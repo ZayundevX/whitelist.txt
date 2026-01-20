@@ -1,3 +1,4 @@
 Whitelist = {
     "fh_user1",
+    "uKingzaum_welixx",
 }
